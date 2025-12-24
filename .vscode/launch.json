@@ -1,0 +1,59 @@
+{
+    "configurations": [
+        {
+            "name": "Run service_primary_adapter as module",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "exdevlab.web_pubsub.service.primary_adapter",
+            "console": "integratedTerminal",
+            "env": {
+                "EXDEVLAB_WEB_PUBSUB_SERVICE_CONFIG_FILE_PATH": "${workspaceFolder}/local-dev/localdev.env"
+            },
+            "justMyCode": true
+        },
+        {
+            "name": "run service_primary_adapter as script",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/app/exdevlab/web_pubsub/service/primary_adapter/__main__.py",
+            "console": "integratedTerminal",
+            "env": {
+                "EXDEVLAB_WEB_PUBSUB_SERVICE_CONFIG_FILE_PATH": "${workspaceFolder}/local-dev/localdev.env"
+            }
+        },
+                {
+            "name": "Run producer_client as module",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "exdevlab.web_pubsub.test_service.producer_client",
+            "console": "integratedTerminal",
+            "env": {
+                "EXDEVLAB_WEB_PUBSUB_SERVICE_CONFIG_FILE_PATH": "${workspaceFolder}/local-dev/localdev.env"
+            },
+            "justMyCode": true
+        },
+                {
+            "name": "Run consumer_client as module",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "exdevlab.web_pubsub.test_service.consumer_client",
+            "console": "integratedTerminal",
+            "env": {
+                "EXDEVLAB_WEB_PUBSUB_SERVICE_CONFIG_FILE_PATH": "${workspaceFolder}/local-dev/localdev.env"
+            },
+            "justMyCode": true
+        },
+        {
+            "name": "run all tests",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "pytest",
+            "args": [
+                "${workspaceFolder}/app/exdevlab/web_pubsub/test_service"
+            ],
+            "console": "integratedTerminal",
+            "purpose": ["debug-test"],
+            "justMyCode": true
+        }
+    ]
+}

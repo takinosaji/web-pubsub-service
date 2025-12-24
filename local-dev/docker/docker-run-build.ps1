@@ -1,0 +1,1 @@
+docker run --rm web-pubsub-service-build:latest

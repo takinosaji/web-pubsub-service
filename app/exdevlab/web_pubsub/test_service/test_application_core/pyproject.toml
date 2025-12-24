@@ -1,0 +1,45 @@
+[tool.poetry]
+name = "web-pubsub-test-service-test-application-core"
+version = "0.0.0"
+description = "Application Core Tests for EXDEVLAB-WEB-PUBSUB-SERVICE"
+authors = ["TakinosaJi <kostiantyn.chomakov@gmail.com>"]
+license = "Apache-2.0"
+readme = "README.md"
+
+packages = [
+    { include = "exdevlab/web_pubsub/test_service/test_application_core", from = "../../../../" },
+]
+
+exclude = [
+    "*.lock",
+    "*.toml",
+    "README.md",
+    "./secondary_ports",
+]
+
+classifiers = [
+    'Programming Language :: Python :: 3',
+    "License :: OSI Approved :: Apache Software License",
+    'Operating System :: OS Independent'
+]
+
+[tool.poetry.dependencies]
+python = "^3.14"
+structlog = "^25.3.0"
+pytest = "^9.0.2"
+pytest-asyncio = "^1.3.0"
+Faker = "^37.1.0"
+spinq = "^1.1.0"
+web-pubsub-service-application-core = { path = "../../service/application_core", develop = true }
+
+[project]
+name = "web-pubsub-test-service-test-application-core"
+
+[project.urls]
+homepage = "https://github.com/takinosaji/web-pubsub-service"
+repository = "https://github.com/takinosaji/web-pubsub-service"
+documentation = "https://github.com/takinosaji/web-pubsub-service"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

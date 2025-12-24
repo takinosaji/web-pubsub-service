@@ -1,0 +1,14 @@
+{
+  "name": "simple-socketio-client",
+  "version": "1.0.0",
+  "description": "A simple Node.js app that connects to a Socket.IO server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.5.4",
+    "axios": "^1.4.0",
+    "uuid": "^9.0.1"
+  }
+}

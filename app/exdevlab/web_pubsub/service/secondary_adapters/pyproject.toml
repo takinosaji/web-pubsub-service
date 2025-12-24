@@ -1,0 +1,43 @@
+[tool.poetry]
+name = "web-pubsub-service-secondary-adapters"
+version = "0.0.0"
+description = "Web PubSub Service Secondary Adapters"
+authors = ["TakinosaJi <kostiantyn.chomakov@gmail.com>"]
+license = "Apache-2.0"
+readme = "README.md"
+
+packages = [
+    { include = "exdevlab/web_pubsub/service/secondary_adapters", from = "../../../../" },
+]
+
+exclude = [
+    "*.lock",
+    "*.toml",
+    "README.md"
+]
+
+classifiers = [
+    'Programming Language :: Python :: 3',
+    "License :: OSI Approved :: Apache Software License",
+    'Operating System :: OS Independent'
+]
+
+[tool.poetry.dependencies]
+python = "^3.14"
+returns = "^0.25.0"
+structlog = "^25.3.0"
+pydantic = "^2.11.3"
+spinq = "^1.1.0"
+web-pubsub-service-application-core-secondary-ports = { path = "../application_core/secondary_ports", develop = true }
+
+[project]
+name = "web-pubsub-service-secondary-adapters"
+
+[project.urls]
+homepage = "https://github.com/takinosaji/web-pubsub-service"
+repository = "https://github.com/takinosaji/web-pubsub-service"
+documentation = "https://github.com/takinosaji/web-pubsub-service"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
